@@ -1,0 +1,50 @@
+/* Textarea styling */
+textarea {
+  width: 40%;
+  padding: 1rem;
+  font-size: 16px;
+  border: 2px solid #ddd;           /* Default border */
+  border-radius: 8px;
+  resize: vertical;
+  min-height: 120px;
+  transition: border-color 0.2s;    /* Smooth color change */
+  color: #333;
+}
+
+/* Focused state */
+textarea:focus {
+  outline: none;
+  border-color: #185fa5;            /* Blue border when typing */
+  box-shadow: 0 0 0 3px rgba(24, 95, 165, 0.1);
+}
+
+/* Maximum capacity state */
+textarea.max-reached {
+  border-color: #e24b4a;            /* Red border */
+  box-shadow: 0 0 0 3px rgba(226, 75, 74, 0.1);
+}
+
+/* Counter display */
+.counter-container {
+  display: flex;
+  /* justify-content: flex-end; */
+  margin-top: 0.75rem;
+  font-size: 14px;
+}
+
+.char-count {
+  font-weight: 500;
+  color: #333;                      /* Default color */
+}
+
+.char-count.warning {
+  color: #ba7517;                   /* Orange - 70-99% */
+}
+
+.char-count.danger {
+  color: #e24b4a;                   /* Red - 100% */
+}
+
+.char-max {
+  color: #999;                      /* Muted max label */
+}
